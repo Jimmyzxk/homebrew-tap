@@ -1,6 +1,6 @@
 cask "macsoftx" do
-  version "1.0.4"
-  sha256 "d6b3be015843abeab1c97e2928274aa60bbfe4894e4791f17a7573c44034a6e7"
+  version "1.0.5"
+  sha256 "fbb074e9080aeef47a3f5600f014f6fad82ede41f38ee7f8d9496da52cfcaa1b"
 
   url "https://github.com/Jimmyzxk/MacSoftX/releases/download/v#{version}/MacsoftX-#{version}.dmg"
   name "Macsoft X"
