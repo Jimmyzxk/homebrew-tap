@@ -1,6 +1,6 @@
 cask "macsoftx" do
-  version "1.0.9"
-  sha256 "b94bd8f38149211fd49ef2b4b9698f59bee8fd4c1fce55073ba3e8a5819cc74d"
+  version "1.0.10"
+  sha256 "40d775138cee0ff8510867e8973d275e282d69d0f19de71d79849cd80518a758"
 
   url "https://github.com/Jimmyzxk/MacSoftX/releases/download/v#{version}/MacsoftX-#{version}.dmg"
   name "Macsoft X"
@@ -15,6 +15,8 @@ cask "macsoftx" do
   depends_on macos: :sequoia
 
   app "Macsoft X.app"
+
+  uninstall quit: "io.github.jimmyzxk.macsoftx"
 
   zap trash: [
     "~/Library/Application Support/upmac",
